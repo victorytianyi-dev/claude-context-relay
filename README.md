@@ -43,7 +43,7 @@ Example of what you see at the end of a reply:
 Requires Claude Code and Python 3.8+ (macOS or Linux; on Windows use WSL, or edit the hook command in `settings.json`).
 
 ```bash
-git clone https://github.com/<you>/claude-context-relay.git
+git clone https://github.com/victorytianyi-dev/claude-context-relay.git
 cd claude-context-relay
 python3 install.py --dry-run      # see what will change
 python3 install.py                # English reminders (use --lang zh for Chinese)

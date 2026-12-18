@@ -43,7 +43,7 @@ Claude 每走一步，都要把整段对话重新发一遍。所以大致是：
 需要 Claude Code 和 Python 3.8+（macOS 或 Linux；Windows 用 WSL，或者自己改 `settings.json` 里的钩子命令）。
 
 ```bash
-git clone https://github.com/<you>/claude-context-relay.git
+git clone https://github.com/victorytianyi-dev/claude-context-relay.git
 cd claude-context-relay
 python3 install.py --lang zh --dry-run   # 先看会改哪些地方
 python3 install.py --lang zh             # 中文提醒
