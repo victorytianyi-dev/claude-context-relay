@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.jsonl
 report*.md
+发帖稿/
